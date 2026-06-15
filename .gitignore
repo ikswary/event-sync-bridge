@@ -1,0 +1,19 @@
+# Gradle / build outputs
+.gradle/
+build/
+
+# Internal notes & logs (비공개 — `_` 접두)
+_*
+
+# Local tooling config (머신 종속 JDK 경로 — 공개 제외)
+gradle.properties
+
+# OMC / Claude
+.omc/
+.claude/
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

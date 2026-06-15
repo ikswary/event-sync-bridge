@@ -1,0 +1,8 @@
+# 줄바꿈 정규화 — 텍스트는 LF로 통일(체크아웃 시 CRLF 변환·경고 방지)
+* text=auto eol=lf
+
+# 윈도우 배치 스크립트는 CRLF 유지
+*.bat text eol=crlf
+
+# 바이너리는 손대지 않음
+*.jar binary
